@@ -2,7 +2,7 @@
 
 **Verified food redistribution platform** — connecting verified surplus-food donors with trusted humanitarian organisations in Kigali, Rwanda, to reduce food waste and feed communities through a reliable, accountable redistribution chain.
 
-**Repository:** [github.com/Lisky-pixel/Sangira](https://github.com/Lisky-pixel/Sangira)
+**Repository:** [github.com/dazeez1/Sangira](https://github.com/dazeez1/Sangira.git)
 
 ## Table of contents
 
@@ -73,7 +73,7 @@ The platform addresses three gaps identified in existing food-redistribution sys
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Lisky-pixel/Sangira.git
+git clone https://github.com/dazeez1/Sangira.git
 cd Sangira
 ```
 
@@ -169,7 +169,7 @@ npm run preview    # http://localhost:4173
 
 ### Figma mockups
 
-**[Sangira's Project — Figma Design](https://www.figma.com/design/OkPjKY4IEVUa7KgodNeEjB/Sangira-s-Project?node-id=0-1&t=6eg7Vif2RqTzShN0-1)**
+**[Sangira's Project — Figma Design](https://www.figma.com/design/rWMDFowhGHlzKt2wqhLLGy/Sangira%22s-Project?node-id=0-1&t=qLkNQPzr7AO156J2-1)**
 
 The complete UI was designed and reviewed screen by screen before implementation, covering all three roles (donor, NGO, admin) and every state, including the verification gate, the dual-confirmation pickup flow, and the admin review console.
 
@@ -177,7 +177,7 @@ The complete UI was designed and reviewed screen by screen before implementation
 
 ### Figma prototype
 
-**[Sangira's Project — Interactive Prototype](https://www.figma.com/proto/OkPjKY4IEVUa7KgodNeEjB/Sangira-s-Project?node-id=0-1&t=6eg7Vif2RqTzShN0-1)**
+**[Sangira's Project — Interactive Prototype](https://www.figma.com/proto/rWMDFowhGHlzKt2wqhLLGy/Sangira%22s-Project?node-id=0-1&t=qLkNQPzr7AO156J2-1)**
 
 Click through the full user flows — registration, donor and NGO portals, pickup confirmation, and the admin console — as an interactive preview before diving into the live app.
 
@@ -209,13 +209,5 @@ Screenshots of implemented screens live in [`Docs/`](Docs/).
 | **Phase 4 — Assets**        | [Cloudinary](https://cloudinary.com/)          | Verification documents and food-listing images                     |
 | **Phase 5 — Notifications** | SMS gateway integration                        | Time-critical alerts (matches, acceptances, expiry, confirmations) |
 | **Phase 6 — Domain**        | Custom domain (e.g. `app.sangira.rw`)          | Production URL + SSL                                               |
-
----
-
-## Video demo
-
-A **5–10 minute** walkthrough demonstrating the platform's core flows (donor, NGO, and admin):
-
-**[Watch on Google Drive →](https://drive.google.com/drive/folders/1j62ls5-AamBS4uboGOSMdm_Juq6cFP28?usp=sharing)**
 
 ---
